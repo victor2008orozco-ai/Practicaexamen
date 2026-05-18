@@ -1245,3 +1245,508 @@ footer{
 
     color:#555;
 }
+/* ================================= */
+/* FIX GENERAL RESPONSIVE */
+/* ================================= */
+
+html{
+
+    overflow-x:hidden;
+}
+
+body{
+
+    overflow-x:hidden;
+}
+
+/* NAV RESPONSIVE */
+
+@media(max-width:1100px){
+
+    header{
+
+        flex-direction:column;
+
+        gap:20px;
+
+        padding:20px;
+    }
+
+    nav{
+
+        width:100%;
+
+        justify-content:center;
+
+        flex-wrap:wrap;
+
+        gap:12px;
+    }
+
+    nav a{
+
+        font-size:16px;
+
+        padding:12px 18px;
+    }
+
+    .dropbtn{
+
+        font-size:16px;
+
+        padding:12px 18px;
+    }
+
+    .dropdown-content{
+
+        left:50%;
+
+        transform:translateX(-50%) translateY(10px);
+    }
+
+    .dropdown:hover .dropdown-content{
+
+        transform:translateX(-50%) translateY(0);
+    }
+}
+
+/* TABLET */
+
+@media(max-width:900px){
+
+    .hero{
+
+        height:500px;
+
+        justify-content:center;
+
+        text-align:center;
+
+        padding:20px;
+    }
+
+    .hero-text{
+
+        max-width:100%;
+    }
+
+    .hero-text h2{
+
+        font-size:55px;
+    }
+
+    .hero-text p{
+
+        font-size:22px;
+    }
+
+    .titulo{
+
+        font-size:45px;
+
+        margin:70px 0 50px;
+    }
+
+    .cards{
+
+        padding:0 20px 80px;
+    }
+
+    .card{
+
+        flex-direction:column;
+
+        min-height:auto;
+    }
+
+    .card img{
+
+        width:100%;
+
+        height:320px;
+    }
+
+    .card-content{
+
+        width:100%;
+
+        padding:40px;
+    }
+
+    .card-content h3{
+
+        font-size:40px;
+    }
+
+    .card-content p{
+
+        font-size:18px;
+
+        line-height:1.8;
+    }
+
+    .card-content button{
+
+        width:100%;
+    }
+
+    .detalle-container{
+
+        padding:40px 20px;
+    }
+
+    .detalle-info{
+
+        padding:35px;
+    }
+
+    #detalle-nombre{
+
+        font-size:45px;
+    }
+
+    #detalle-descripcion{
+
+        font-size:19px;
+    }
+
+    .extra-info p{
+
+        font-size:18px;
+    }
+
+    .beneficios li{
+
+        font-size:18px;
+    }
+
+    .info-banner-text h1{
+
+        font-size:50px;
+    }
+
+    .info-banner-text p{
+
+        font-size:22px;
+    }
+
+    .historia-texto{
+
+        padding:35px;
+    }
+
+    .historia-texto h2{
+
+        font-size:40px;
+    }
+
+    .historia-texto p{
+
+        font-size:18px;
+    }
+
+    .contacto-box{
+
+        padding:35px;
+    }
+
+    .contacto-box h1{
+
+        font-size:40px;
+    }
+
+    .contacto-box p{
+
+        font-size:18px;
+    }
+}
+
+/* CELULAR */
+
+@media(max-width:600px){
+
+    header{
+
+        padding:18px;
+    }
+
+    .logo{
+
+        flex-direction:column;
+
+        text-align:center;
+    }
+
+    .logo h1{
+
+        font-size:22px;
+    }
+
+    .logo i{
+
+        font-size:28px;
+    }
+
+    nav{
+
+        gap:8px;
+    }
+
+    nav a{
+
+        font-size:14px;
+
+        padding:10px 14px;
+    }
+
+    .dropbtn{
+
+        font-size:14px;
+
+        padding:10px 14px;
+    }
+
+    .dropdown-content{
+
+        min-width:250px;
+    }
+
+    .hero{
+
+        height:420px;
+    }
+
+    .hero-text h2{
+
+        font-size:38px;
+
+        line-height:1.2;
+    }
+
+    .hero-text p{
+
+        font-size:18px;
+    }
+
+    .busqueda{
+
+        margin-top:-30px;
+    }
+
+    .busqueda-box{
+
+        padding:15px 20px;
+    }
+
+    .busqueda-box input{
+
+        font-size:16px;
+    }
+
+    .titulo{
+
+        font-size:34px;
+    }
+
+    .card{
+
+        border-radius:30px;
+    }
+
+    .card img{
+
+        height:240px;
+    }
+
+    .card-content{
+
+        padding:25px;
+    }
+
+    .card-content h3{
+
+        font-size:30px;
+    }
+
+    .card-content p{
+
+        font-size:16px;
+    }
+
+    .card-content button{
+
+        padding:16px;
+
+        font-size:16px;
+    }
+
+    .detalle-card{
+
+        border-radius:30px;
+    }
+
+    .detalle-card img{
+
+        height:240px;
+    }
+
+    .detalle-info{
+
+        padding:25px;
+    }
+
+    #detalle-categoria{
+
+        font-size:14px;
+    }
+
+    #detalle-nombre{
+
+        font-size:34px;
+    }
+
+    #detalle-descripcion{
+
+        font-size:17px;
+
+        line-height:1.8;
+    }
+
+    .extra-info{
+
+        padding:25px;
+    }
+
+    .extra-info h2{
+
+        font-size:28px;
+    }
+
+    .extra-info p{
+
+        font-size:16px;
+    }
+
+    .beneficios{
+
+        padding:25px;
+    }
+
+    .beneficios h2{
+
+        font-size:28px;
+    }
+
+    .beneficios li{
+
+        font-size:16px;
+    }
+
+    .btn-regresar{
+
+        width:100%;
+
+        justify-content:center;
+    }
+
+    .info-banner{
+
+        height:350px;
+    }
+
+    .info-banner-text h1{
+
+        font-size:36px;
+    }
+
+    .info-banner-text p{
+
+        font-size:17px;
+    }
+
+    .info-content{
+
+        padding:60px 20px;
+    }
+
+    .info-card{
+
+        padding:30px;
+    }
+
+    .info-card h2{
+
+        font-size:28px;
+    }
+
+    .info-card p{
+
+        font-size:16px;
+    }
+
+    .historia{
+
+        padding:20px 20px 70px;
+    }
+
+    .historia-texto{
+
+        padding:25px;
+    }
+
+    .historia-texto h2{
+
+        font-size:32px;
+    }
+
+    .historia-texto p{
+
+        font-size:16px;
+    }
+
+    .valores h2{
+
+        font-size:36px;
+    }
+
+    .valor-box{
+
+        padding:30px;
+    }
+
+    .contacto-box{
+
+        padding:25px;
+    }
+
+    .contacto-box h1{
+
+        font-size:34px;
+    }
+
+    .contacto-item{
+
+        flex-direction:column;
+
+        text-align:center;
+
+        padding:20px;
+    }
+
+    .contacto-item h3{
+
+        font-size:22px;
+    }
+
+    .contacto-item span{
+
+        font-size:16px;
+    }
+
+    footer{
+
+        font-size:15px;
+
+        padding:25px;
+    }
+}
